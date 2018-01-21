@@ -7,3 +7,13 @@
 `mods.GalacticraftTweaker.addCircuitFabricatorRecipe(IItemStack output, IItemStack input1, IItemStack input2, IItemStack input3, IItemStack input4, IItemStack input5)`
 
 **Example Script:** `mods.GalacticraftTweaker.addCircuitFabricatorRecipe(<galacticraftcore:basic_item:14>, <minecraft:emerald>, <galacticraftcore:basic_item:2>, <galacticraftcore:basic_item:2>, <minecraft:redstone>, <minecraft:repeater>);`
+
+## Remove a Recipe from the Compressor
+`mods.GalacticraftTweaker.removeCompressorRecipe(IItemStack output)`
+
+**Example Script:** `mods.GalacticraftTweaker.removeCompressorRecipe(<galacticraftcore:basic_item:6>);`
+
+## Add a Shapeless Recipe for the Compressor
+`mods.GalacticraftTweaker.addCompressorShapelessRecipe(IItemStack output, @Optional IItemStack input1, @Optional IItemStack input2, @Optional IItemStack input3, @Optional IItemStack input4, @Optional IItemStack input5, @Optional IItemStack input6, @Optional IItemStack input7, @Optional IItemStack input8, @Optional IItemStack input9)`
+
+**Example Script:** `mods.GalacticraftTweaker.addCompressorShapelessRecipe(<galacticraftcore:basic_item:14>,<minecraft:emerald>, null, null, null, null, null, null, null, null);`
