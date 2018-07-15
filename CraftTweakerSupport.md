@@ -1,5 +1,7 @@
 ## Remove a Recipe from the Circuit Fabricator
-`mods.GalacticraftTweaker.removeCircuitFabricatorRecipe(IItemStack output)`
+`mods.GalacticraftTweaker.removeCircuitFabricatorRecipe(IItemStack output)` 
+
+**Make sure to put output amount for recipes that create multiple for example** `mods.GalacticraftTweaker.removeCircuitFabricatorRecipe(<galacticraftcore:basic_item:13> * 3);`
 
 **Example Script:** `mods.GalacticraftTweaker.removeCircuitFabricatorRecipe(<galacticraftcore:basic_item:14>);`
 
@@ -9,7 +11,9 @@
 **Example Script:** `mods.GalacticraftTweaker.addCircuitFabricatorRecipe(<galacticraftcore:basic_item:14>, <minecraft:emerald>, <galacticraftcore:basic_item:2>, <galacticraftcore:basic_item:2>, <minecraft:redstone>, <minecraft:repeater>);`
 
 ## Remove a Recipe from the Compressor
-`mods.GalacticraftTweaker.removeCompressorRecipe(IItemStack output)`
+`mods.GalacticraftTweaker.removeCompressorRecipe(IItemStack output)` 
+
+**Make sure to put output amount for recipes that create multiple for example** `mods.GalacticraftTweaker.removeCompressorRecipe(<galacticraftcore:heavy_plating> * 2);`
 
 **Example Script:** `mods.GalacticraftTweaker.removeCompressorRecipe(<galacticraftcore:basic_item:6>);`
 
