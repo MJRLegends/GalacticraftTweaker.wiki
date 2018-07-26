@@ -23,7 +23,7 @@
 **Example Script:** `mods.GalacticraftTweaker.addCompressorShapelessRecipe(<galacticraftcore:basic_item:14>,<minecraft:emerald>, null, null, null, null, null, null, null, null);`
 
 
-## Chnage Space station recipe
+## Change Space station recipe
 `mods.GalacticraftTweaker.modifySpaceStationRecipe(int spaceStstionID, @Optional IItemStack input1, @Optional IItemStack input2, @Optional IItemStack input3, @Optional IItemStack input4, @Optional IItemStack input5)`
 
 **Example Script:** `mods.GalacticraftTweaker.modifySpaceStationRecipe(-27, <galacticraftcore:basic_item:14> *12,<minecraft:emerald> * 64, null, null, null);`
